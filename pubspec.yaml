@@ -1,0 +1,42 @@
+name: ue_app
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  google_fonts: ^6.3.1
+  flutter_localization: ^0.3.3
+  flutter_localizations:
+    sdk: flutter
+  device_preview: ^1.3.1
+  permission_handler: ^12.0.1
+  mobile_scanner: ^7.1.2
+  flutter_native_splash: ^2.4.6
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+  flutter_bloc: ^9.1.1
+  dio: ^5.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/shatat.jpg"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/

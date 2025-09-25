@@ -1,0 +1,13 @@
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/logo_resized_512.png
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/logo_resized_512.png
+    android_gravity: center
+
+  ios_content_mode: scaleAspectFit  
+  android: true
+  ios: true
+  web: false
